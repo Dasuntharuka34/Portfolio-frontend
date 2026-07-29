@@ -78,17 +78,17 @@ export default function Home() {
               </div>
             </div>
             {/* Project Card 3 */}
-            {/* <div className="bg-background rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+            <div className="bg-background rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
               <div className="p-6">
-                <h3 className="text-xl font-semibold mb-2">Project Title 3</h3>
+                <h3 className="text-xl font-semibold mb-2">AI Resume Optimizer</h3>
                 <p className="text-foreground/80 mb-4">
-                  A brief description of the project, its purpose, and the technologies used.
+                  A full-stack web application that leverages artificial intelligence to parse, analyze, and optimize resumes. It allows users to upload their resumes and utilizes multiple AI models to provide personalized feedback and suggestions.
                 </p>
-                <a href="#" className="font-medium text-blue-600 hover:underline">
+                <a href="https://resume-optimizer-client.vercel.app/" className="font-medium text-blue-600 hover:underline">
                   View Details &rarr;
                 </a>
               </div>
-            </div> */}
+            </div>
           </div>
         </section>
 

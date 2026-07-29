@@ -14,12 +14,12 @@ const projects = [
     link: 'https://realtime-task-management-system-fro.vercel.app',
     technologies: ['React', 'Node.js', 'MongoDB', 'Vercel', 'Tailwind CSS'],
   },
-  // {
-  //   title: 'Project Three',
-  //   description: 'A brief description of Project Three. This is a full-stack application that demonstrates both front-end and back-end skills.',
-  //   link: '#',
-  //   technologies: ['Python', 'Django', 'PostgreSQL'],
-  // },
+  {
+    title: 'AI Resume Optimizer',
+    description: 'A full-stack web application that leverages artificial intelligence to parse, analyze, and optimize resumes. It allows users to upload their resumes (PDFs or Word documents) and utilizes multiple AI models—including OpenAI, Google Gemini, and Groq—to provide personalized feedback, tailoring, and suggestions for improvement.',
+    link: 'https://resume-optimizer-client.vercel.app/',
+    technologies: ['React', 'Node.js', 'MongoDB', 'OpenAI API', 'Tailwind CSS', 'Vite'],
+  },
 ];
 
 const ProjectCard = ({ title, description, link, technologies }: typeof projects[0]) => (
