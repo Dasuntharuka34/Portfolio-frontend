@@ -867,19 +867,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Mobile Helper Banner */}
-            <div className="sm:hidden px-4 py-2 bg-blue-500/10 border-b border-blue-500/20 flex items-center justify-between text-xs text-blue-600 font-medium">
-              <span>Mobile preview shows Page 1</span>
-              <a
-                href="/CV.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-bold underline"
-              >
-                View all pages <ExternalLink size={12} />
-              </a>
-            </div>
-
             {/* Modal Body: High Quality Embedded PDF Viewer */}
             <div className="flex-grow w-full bg-foreground/[0.04] relative overflow-y-auto">
               <object
