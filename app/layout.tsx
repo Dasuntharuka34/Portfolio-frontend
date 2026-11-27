@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Portfolio - Dasun Tharuka",
-  description: "A portfolio showcasing projects and skills of Dasun Tharuka, a passionate Computer Science undergraduate.",
+  description: "A portfolio showcasing projects and skills of Dasun Tharuka, a passionate Computer Science graduate and software developer.",
 };
 
 export default function RootLayout({

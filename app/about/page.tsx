@@ -27,7 +27,7 @@ export default function About() {
             </div>
             <div className="md:w-1/2 text-lg text-foreground/80">
               <p className="mb-4">
-                Hello! I&apos;m Dasun Tharuka, a computer science undergraduate with a strong passion for developing innovative software solutions. My journey in the world of programming started with a simple &quot;Hello, World!&quot; and has since grown into a full-fledged passion for building applications that can make a difference.
+                Hello! I&apos;m Dasun Tharuka, a computer science graduate with a strong passion for developing innovative software solutions. My journey in the world of programming started with a simple &quot;Hello, World!&quot; and has since grown into a full-fledged passion for building applications that can make a difference.
               </p>
               <p className="mb-4">
                 I am proficient in a variety of technologies including React, Next.js, and TypeScript for front-end development, and Node.js for back-end systems. I enjoy tackling complex problems and turning ideas into reality through code.
